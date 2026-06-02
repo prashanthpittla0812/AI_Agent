@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+chroma_db/
+uploads/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/

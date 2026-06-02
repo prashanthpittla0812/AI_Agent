@@ -1,0 +1,42 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "RAG-based AI Knowledge Assistant with OCR and ASR support"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "python-multipart>=0.0.9",
+    "aiofiles>=23.0.0",
+    "pydantic-settings>=2.0.0",
+    "langchain>=0.2.0",
+    "langchain-community>=0.2.0",
+    "langchain-openai>=0.1.0",
+    "langchain-ollama>=0.2.0",
+    "langchain-chroma>=0.1.0",
+    "langchain-text-splitters>=0.2.0",
+    "chromadb>=0.5.0",
+    "PyPDF2>=3.0.0",
+    "pdf2image>=1.16.0",
+    "pillow>=10.0.0",
+    "pytesseract>=0.3.0",
+    "faster-whisper>=1.0.0",
+    "mutagen>=1.47.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.21.0",
+    "httpx>=0.27.0",
+    "ruff>=0.3.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
